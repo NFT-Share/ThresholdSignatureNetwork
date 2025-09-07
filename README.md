@@ -41,14 +41,14 @@ src/
     └── config.rs       # Node configuration
 ```
 
-## Phase 1: DKG Implementation
+## DKG Implementation
 
 Uses `threshold-secp256k1` library for secure distributed key generation.
 
-## Phase 2: Threshold Signing
+## Threshold Signing
 
 Implements partial signature collection and aggregation.
 
-## Phase 3: Networking
+## Networking
 
 Simple HTTP API for node communication.
